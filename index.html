@@ -26,11 +26,11 @@
     }
 
     header {
-      min-height: 100vh;
+      min-height: 95vh;
       display: flex;
       align-items: center;
-      padding: 6rem 8vw;
-      gap: 4rem;
+      padding: 4rem 8vw;
+      gap: 3rem;
       flex-wrap: wrap;
     }
 
@@ -40,13 +40,14 @@
 
     .hero h1 {
       font-family: "Playfair Display", serif;
-      font-size: clamp(2.5rem, 5vw, 4rem);
-      margin-bottom: 1rem;
+      font-size: clamp(2.8rem, 5vw, 4rem);
+      margin-bottom: .8rem;
     }
 
     .hero p {
       color: var(--muted);
       font-size: 1.1rem;
+      margin-bottom: 1rem;
     }
 
     .portrait {
@@ -54,11 +55,11 @@
       height: 260px;
       border-radius: 20px;
       object-fit: cover;
-      border: 1px solid rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.12);
     }
 
     section {
-      padding: 5rem 8vw;
+      padding: 4rem 8vw;
       border-top: 1px solid rgba(255,255,255,0.05);
     }
 
@@ -69,7 +70,7 @@
     }
 
     .about {
-      max-width: 720px;
+      max-width: 760px;
       color: var(--muted);
     }
 
@@ -101,11 +102,17 @@
       font-size: .95rem;
     }
 
-    footer {
-      padding: 4rem 8vw;
-      color: var(--muted);
-      font-size: .9rem;
-      border-top: 1px solid rgba(255,255,255,0.05);
+    .film-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    iframe {
+      width: 100%;
+      height: 200px;
+      border-radius: 12px;
+      border: none;
     }
 
     a {
@@ -116,19 +123,25 @@
 </head>
 <body>
 
+  <!-- HERO -->
   <header>
     <div class="hero">
       <h1>Joel John Jobinse</h1>
       <p><strong>Writer. Filmmaker. AI Student. Building meaning in machines.</strong></p>
       <p>
-        I tell stories with words, images, and algorithms.  
-        Sometimes they become novels. Sometimes they become films.  
-        Sometimes they become products. Always, they try to say something human.
+        Storytelling and data are the two lenses through which I see the world.
+        I’m a B.Tech Artificial Intelligence & Machine Learning student at Saveetha Engineering College (Batch 2027),
+        and an aspiring filmmaker, screenwriter, and author.
+      </p>
+      <p>
+        I enjoy turning messy real-world problems into structured models, visuals, and narratives people can actually use—
+        whether that becomes a poem, a film, or a machine learning system.
       </p>
     </div>
-    <img src="joel.jpeg" alt="Joel Jobinse" class="portrait" />
+    <img src="joel.jpg" alt="Joel John Jobinse" class="portrait" />
   </header>
 
+  <!-- ABOUT -->
   <section>
     <h2>About</h2>
     <div class="about">
@@ -136,60 +149,244 @@
         I work across two disciplines: narrative and computation.
       </p>
       <p>
-        As a writer and filmmaker, I explore themes of identity, mortality, and meaning.  
-        As an AI & Machine Learning student, I design systems that observe, learn, and respond.
+        As a writer and filmmaker, I explore identity, loss, transformation, and the quiet intensity of human connection.
+        As an AI & Machine Learning student, I build systems that observe, learn, and respond—turning uncertainty into insight.
       </p>
       <p>
-        To me, film teaches empathy. Code teaches structure.  
-        The future I want to build sits somewhere in between—tools that feel alive, expressive, and deeply human.
+        I’ve built end-to-end ML projects in fraud detection, analytics, and emotional AI using Python, SQL, Pandas,
+        scikit-learn, and Streamlit. At the same time, I write poetry, screenplays, and short films that are character-driven
+        and emotionally grounded.
+      </p>
+      <p>
+        I’m looking for spaces where analytical thinking, creativity, and storytelling meet—especially in fintech,
+        cybersecurity, and media technology.
       </p>
     </div>
   </section>
 
+  <!-- WORKS -->
   <section>
-    <h2>Work</h2>
+    <h2>Works</h2>
     <div class="grid">
+
       <div class="card">
-        <h3><a href="https://ebooks.bookleafpub.com/product-page/the-red-rose-that-turned-black" target="_blank">The Red Rose That Turned Black</a></h3>
+        <h3>
+          <a href="https://ebooks.bookleafpub.com/product-page/the-red-rose-that-turned-black" target="_blank">
+            The Red Rose That Turned Black
+          </a>
+        </h3>
         <p>
-          A novel exploring identity, mortality, and the cost of wishing for perfection.  
-          Written as a meditation on death, youth, and the stories we leave behind.
+          A moving and evocative collection of poems about the tumultuous journey of adolescent love,
+          where innocence collides with heartbreak. Through vivid verses, the book traces how a once-vibrant
+          red rose slowly turns black—capturing the raw emotions of youth, longing, and loss.
         </p>
       </div>
 
       <div class="card">
-        <h3><a href="https://pocketgrowth.vercel.app/" target="_blank">PocketGrowth</a></h3>
+        <h3>
+          <a href="https://pocketgrowth.vercel.app/" target="_blank">
+            PocketGrowth
+          </a>
+        </h3>
         <p>
-          A personal finance app designed to teach discipline and foresight.  
-          Features simulated banking, savings projections, and behavioral nudges.
-          Built with full-stack architecture and a user-first philosophy.
+          A personal finance web app designed to change saving behavior, not just track money.
+          PocketGrowth simulates linking a bank account and locking a portion of funds as savings,
+          introducing intent and friction to reduce impulsive spending.
+        </p>
+        <p>
+          Built as a group project using React (Vite), Node.js, Express, and MongoDB,
+          focusing on product thinking, UX, and behavioral design.
         </p>
       </div>
 
       <div class="card">
-        <h3><a href="https://mindly.streamlit.app/" target="_blank">Mindly</a></h3>
+        <h3>
+          <a href="https://mindly.streamlit.app/" target="_blank">
+            Mindly
+          </a>
+        </h3>
         <p>
-          An emotional reflection app that transforms conversations into insight.  
-          Tracks mood, traits, and personal growth over time using AI-driven summaries.
-          Designed as a gentle mirror for the self.
+          An AI-powered emotional reflection app built with Streamlit.
+          Mindly acts as a compassionate digital space for conversation, trait analysis,
+          emotional trends, and personalized advice extraction.
+        </p>
+        <p>
+          Designed for anyone who just wants to talk, reflect, and feel heard—even when no one’s around.
         </p>
       </div>
+
     </div>
   </section>
 
-  <footer>
+  <!-- FILM -->
+  <section>
+    <h2>Film</h2>
+    <p style="color: var(--muted); max-width: 720px;">
+      I’m an aspiring filmmaker and screenwriter, interested in character-driven, emotionally grounded stories.
+      My films explore mood, silence, and the small moments that define people.
+    </p>
+
+    <div class="film-grid">
+      <!-- Replace these with your actual featured videos if you want -->
+      <iframe src="https://www.youtube.com/embed?listType=user_uploads&list=JOVIAFILMS"></iframe>
+      <iframe src="https://www.youtube.com/embed?listType=user_uploads&list=JOVIAFILMS"></iframe>
+      <iframe src="https://www.youtube.com/embed?listType=user_uploads&list=JOVIAFILMS"></iframe>
+    </div>
+  </section>
+  <!-- EXPERIENCE -->
+  <section>
+    <h2>Experience</h2>
+    <div class="grid">
+
+      <div class="card">
+        <h3>Author — Self-Employed</h3>
+        <p><em>Jan 2024 – Present</em></p>
+        <p>
+          Published the poetry collection <strong>“The Red Rose That Turned Black”</strong> with BookLeaf Publishing.
+          Actively write poetry and creative work exploring identity, loss, and transformation.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>ML Engineer & Project Lead — IBM Z Datathon 2025</h3>
+        <p><em>Oct 2025</em></p>
+        <p>
+          Led development of a multi-model Machine Learning fraud detection system for payment security.
+          Built behavioral anomaly detection, digital signature verification, and QR/UPI phishing models
+          using Python, scikit-learn, Pandas, and OpenCV. Deployed via Streamlit for real-time insights.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Intern — Karthikeya Software Solutions Pvt. Ltd.</h3>
+        <p><em>Jul 2024 – Aug 2024</em></p>
+        <p>
+          On-site internship focused on practical software development workflows,
+          collaboration, and production-oriented thinking in real-world environments.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section>
+    <h2>Education & Activities</h2>
+    <div class="grid">
+
+      <div class="card">
+        <h3>B.Tech — Artificial Intelligence & Machine Learning</h3>
+        <p><em>Saveetha Engineering College, 2023 – 2027</em></p>
+        <p>
+          Training in data science, machine learning, analytics, and software systems.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Literary Club — Editor & Office Bearer</h3>
+        <p>
+          Coordinated literary events, organized SAVEELIT ’25, and served as Editor of the club magazine
+          <em>SAVEESPIRE</em>.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Theatre Art Club — Writer</h3>
+        <p>
+          Wrote and developed the stage play <strong>“1999”</strong>, a murder-mystery thriller.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Saveetha Speakers Forum — Office Bearer</h3>
+        <p>
+          Coordinated events that encouraged public speaking and performance among students.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section>
+    <h2>Certifications</h2>
+    <div class="grid">
+
+      <div class="card">
+        <h3>Google Data Analytics Specialization</h3>
+        <p>Google — Nov 2025</p>
+      </div>
+
+      <div class="card">
+        <h3>JPMorgan Chase — Software Engineering Job Simulation</h3>
+        <p>Forage — May 2025</p>
+      </div>
+
+      <div class="card">
+        <h3>Introduction to Programming with MATLAB</h3>
+        <p>Vanderbilt University — Apr 2025</p>
+      </div>
+
+      <div class="card">
+        <h3>Tata Group — Data Visualisation Job Simulation</h3>
+        <p>Forage — Feb 2025</p>
+      </div>
+
+      <div class="card">
+        <h3>EF SET English Certificate (C2 Proficient)</h3>
+        <p>EF SET — Jul 2024</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section>
+    <h2>Skills & Languages</h2>
+    <div class="grid">
+
+      <div class="card">
+        <h3>Technical</h3>
+        <p>
+          Python, SQL, Pandas, NumPy, scikit-learn, Streamlit, React, Node.js, MongoDB,
+          Data Analysis, Machine Learning, Data Visualization, Product Thinking
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Creative</h3>
+        <p>
+          Writing, Poetry, Screenwriting, Filmmaking, Story Development, Editing
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Languages</h3>
+        <p>
+          English (Full Professional) · Hindi (Native) · Malayalam (Native) · Tamil (Native) · Arabic (Elementary)
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="padding: 3rem 8vw; color: var(--muted); border-top: 1px solid rgba(255,255,255,0.05);">
     <p>
-      Let’s talk —  
-      <a href="mailto:joeljobinse@outlook.com">Email</a> · 
-      <a href="https://www.linkedin.com/in/joel-john-jobinse-0b850b2a4/" target="_blank">LinkedIn</a> · 
-      <a href="https://github.com/joeljohnjobinse" target="_blank">GitHub</a>
-      <a href="https://www.youtube.com/@JOVIAFILMS" target="_blank">YouTube</a>
+      Joel John Jobinse —
+      <a href="mailto:joeljobinse@outlook.com">Email</a> ·
+      <a href="https://www.linkedin.com/in/joel-john-jobinse-0b850b2a4/" target="_blank">LinkedIn</a> ·
+      <a href="https://github.com/joeljohnjobinse" target="_blank">GitHub</a> ·
+      <a href="https://www.youtube.com/@JOVIAFILMS" target="_blank">YouTube</a> ·
       <a href="https://www.instagram.com/trijo2710/" target="_blank">Instagram</a>
+    </p>
+
+    <p style="margin-top: 1rem;">
+      <a href="#" style="border: 1px solid rgba(255,255,255,0.2); padding: .6rem 1rem; border-radius: 10px;">
+        Download Résumé (PDF)
+      </a>
     </p>
   </footer>
 
 </body>
 </html>
-
-
-
