@@ -30,6 +30,12 @@
       display: flex;
       align-items: center;
       padding: 6rem 8vw;
+      gap: 4rem;
+      flex-wrap: wrap;
+    }
+
+    .hero {
+      max-width: 520px;
     }
 
     .hero h1 {
@@ -40,8 +46,15 @@
 
     .hero p {
       color: var(--muted);
-      max-width: 520px;
       font-size: 1.1rem;
+    }
+
+    .portrait {
+      width: 260px;
+      height: 260px;
+      border-radius: 20px;
+      object-fit: cover;
+      border: 1px solid rgba(255,255,255,0.1);
     }
 
     section {
@@ -56,7 +69,7 @@
     }
 
     .about {
-      max-width: 700px;
+      max-width: 720px;
       color: var(--muted);
     }
 
@@ -109,26 +122,26 @@
       <p><strong>Writer. Filmmaker. AI Student. Building meaning in machines.</strong></p>
       <p>
         I tell stories with words, images, and algorithms.  
-        Sometimes they become films. Sometimes they become products.  
-        Always, they try to say something human.
+        Sometimes they become novels. Sometimes they become films.  
+        Sometimes they become products. Always, they try to say something human.
       </p>
     </div>
+    <img src="joel.jpg" alt="Joel Jobinse" class="portrait" />
   </header>
 
   <section>
     <h2>About</h2>
     <div class="about">
       <p>
-        I live between two worlds: narrative and logic.  
-        One teaches me how people feel. The other teaches me how systems think.
+        I work across two disciplines: narrative and computation.
       </p>
       <p>
-        I’m finishing my degree in Artificial Intelligence & Machine Learning, while writing fiction, 
-        developing screen stories, and building real-world tech products.  
-        To me, code is another language—and every model is a character with behavior.
+        As a writer and filmmaker, I explore themes of identity, mortality, and meaning.  
+        As an AI & Machine Learning student, I design systems that observe, learn, and respond.
       </p>
       <p>
-        I’m interested in building tools that feel personal, expressive, and quietly powerful.
+        To me, film teaches empathy. Code teaches structure.  
+        The future I want to build sits somewhere in between—tools that feel alive, expressive, and deeply human.
       </p>
     </div>
   </section>
@@ -137,7 +150,7 @@
     <h2>Work</h2>
     <div class="grid">
       <div class="card">
-        <h3>The Red Rose That Turned Black</h3>
+        <h3><a href="https://ebooks.bookleafpub.com/product-page/the-red-rose-that-turned-black" target="_blank">The Red Rose That Turned Black</a></h3>
         <p>
           A novel exploring identity, mortality, and the cost of wishing for perfection.  
           Written as a meditation on death, youth, and the stories we leave behind.
@@ -145,7 +158,7 @@
       </div>
 
       <div class="card">
-        <h3>PocketGrowth</h3>
+        <h3><a href="https://pocketgrowth.vercel.app/" target="_blank">PocketGrowth</a></h3>
         <p>
           A personal finance app designed to teach discipline and foresight.  
           Features simulated banking, savings projections, and behavioral nudges.
@@ -154,7 +167,7 @@
       </div>
 
       <div class="card">
-        <h3>Mindly</h3>
+        <h3><a href="https://mindly.streamlit.app/" target="_blank">Mindly</a></h3>
         <p>
           An emotional reflection app that transforms conversations into insight.  
           Tracks mood, traits, and personal growth over time using AI-driven summaries.
@@ -167,9 +180,9 @@
   <footer>
     <p>
       Let’s talk —  
-      <a href="mailto:youremail@example.com">Email</a> · 
-      <a href="https://www.linkedin.com" target="_blank">LinkedIn</a> · 
-      <a href="https://github.com" target="_blank">GitHub</a>
+      <a href="mailto:joeljobinse@outlook.com">Email</a> · 
+      <a href="https://www.linkedin.com/in/joel-john-jobinse-0b850b2a4/" target="_blank">LinkedIn</a> · 
+      <a href="https://github.com/joeljohnjobinse" target="_blank">GitHub</a>
     </p>
   </footer>
 
