@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Joel Jobinse</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0f0f12;
+      --fg: #f2f2f2;
+      --muted: #b8b8c2;
+      --accent: #e2b714;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.7;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 6rem 8vw;
+    }
+
+    .hero h1 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 520px;
+      font-size: 1.1rem;
+    }
+
+    section {
+      padding: 5rem 8vw;
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+
+    h2 {
+      font-family: "Playfair Display", serif;
+      font-size: 2.2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .about {
+      max-width: 700px;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      padding: 2rem;
+      background: rgba(255,255,255,0.03);
+      border-radius: 14px;
+      transition: transform .2s ease, background .2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      background: rgba(255,255,255,0.06);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-family: "Playfair Display", serif;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: .95rem;
+    }
+
+    footer {
+      padding: 4rem 8vw;
+      color: var(--muted);
+      font-size: .9rem;
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="hero">
+      <h1>Joel Jobinse</h1>
+      <p><strong>Writer. Filmmaker. AI Student. Building meaning in machines.</strong></p>
+      <p>
+        I tell stories with words, images, and algorithms.  
+        Sometimes they become films. Sometimes they become products.  
+        Always, they try to say something human.
+      </p>
+    </div>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <div class="about">
+      <p>
+        I live between two worlds: narrative and logic.  
+        One teaches me how people feel. The other teaches me how systems think.
+      </p>
+      <p>
+        I’m finishing my degree in Artificial Intelligence & Machine Learning, while writing fiction, 
+        developing screen stories, and building real-world tech products.  
+        To me, code is another language—and every model is a character with behavior.
+      </p>
+      <p>
+        I’m interested in building tools that feel personal, expressive, and quietly powerful.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Work</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>The Red Rose That Turned Black</h3>
+        <p>
+          A novel exploring identity, mortality, and the cost of wishing for perfection.  
+          Written as a meditation on death, youth, and the stories we leave behind.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>PocketGrowth</h3>
+        <p>
+          A personal finance app designed to teach discipline and foresight.  
+          Features simulated banking, savings projections, and behavioral nudges.
+          Built with full-stack architecture and a user-first philosophy.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Mindly</h3>
+        <p>
+          An emotional reflection app that transforms conversations into insight.  
+          Tracks mood, traits, and personal growth over time using AI-driven summaries.
+          Designed as a gentle mirror for the self.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>
+      Let’s talk —  
+      <a href="mailto:youremail@example.com">Email</a> · 
+      <a href="https://www.linkedin.com" target="_blank">LinkedIn</a> · 
+      <a href="https://github.com" target="_blank">GitHub</a>
+    </p>
+  </footer>
+
+</body>
+</html>
